@@ -6,6 +6,14 @@ The goal is to demonstrate practical skills in installation, disk management, fi
 
 ---
 
+### 📸 Screenshot
+<img width="702" height="399" alt="image" src="https://github.com/user-attachments/assets/7b7d91af-dad9-4884-87de-47bfe071881d" />
+
+<img width="718" height="311" alt="image" src="https://github.com/user-attachments/assets/367ae27d-e8df-4eda-9088-b4343a2fc0f1" />
+
+
+---
+
 ## 🎯 Objectives
 - Install and configure a Linux operating system.
 - Explore disk partitions and file systems with hands-on demonstrations.
